@@ -1,0 +1,7 @@
+NPM INSTALL REACT-ROUTER-DOM - biblioteca para navegar entre paginas com react, sem recarregar a pagina
+
+NPM INSTALL AXIOS - biblioteca para usar a api
+
+npm install react-toastify - biblioteca de mensagems de alerta
+
+npm install react-icons

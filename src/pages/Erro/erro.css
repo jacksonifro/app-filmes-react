@@ -1,0 +1,25 @@
+.not{
+    width: 100%;
+    height: calc(100vh - 60px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.not h1{ 
+    font-size: 120px;
+    
+}
+
+.not h2{
+    font-size: 30px;
+}
+
+.not a{
+    margin-top: 14px;
+    font-size: 20px;
+    text-decoration: none;
+    color: #116feb;
+}
