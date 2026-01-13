@@ -41,7 +41,7 @@ function Favoritos() {
                         <span>{filme.title}</span>
 
                         <div className="acoes">
-                            <Link className="btn-ver" to={`/filme/${filme.id}`}><FaInfoCircle /> Ver detalhes</Link>
+                            <Link className="btn-ver" to={`/filme/${filme.id}`}><FaInfoCircle /> Detalhes</Link>
                             <button className="btn-remover" onClick={()=>excluirFilme(filme.id)}><FaTrash /> Remover</button>
                         </div>
                     </li>
